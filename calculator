@@ -1,0 +1,32 @@
+#include <iostream>
+#include <iomanip>  // For std::setprecision and std::fixed
+
+using namespace std;
+
+int main() {
+    double num1, num2;
+
+    // Input
+    cout << "Enter the first floating-point number: ";
+    cin >> num1;
+
+    cout << "Enter the second floating-point number: ";
+    cin >> num2;
+
+    // Set output to fixed point with 3 decimal places
+    cout << fixed << setprecision(3);
+
+    // Calculations and Output
+    cout << "\nResults:\n";
+    cout << "Sum: " << (num1 + num2) << endl;
+    cout << "Difference: " << (num1 - num2) << endl;
+    cout << "Product: " << (num1 * num2) << endl;
+
+    if (num2 != 0) {
+        cout << "Quotient: " << (num1 / num2) << endl;
+    } else {
+        cout << "Quotient: Error (division by zero!)" << endl;
+    }
+
+    return 0;
+}
